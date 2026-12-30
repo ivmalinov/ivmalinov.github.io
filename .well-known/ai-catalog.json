@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "https://ivmalinov.github.io",
+    "displayName": "ALFA Zero-Browser MCP Data Actors",
+    "documentationUrl": "https://github.com/ivmalinov/alfa-mcp-data-actors"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:ivmalinov.github.io:mcp:multi-ats-career-jobs-scraper",
+      "type": "application/mcp-server-card+json",
+      "displayName": "ALFA Multi-ATS Career & Jobs Scraper",
+      "description": "Live jobs & auto ATS detection across Greenhouse, Lever, Ashby, SmartRecruiters & Workable.",
+      "url": "https://ivmalinov.github.io/mcp/multi-ats-career-jobs-scraper.json"
+    },
+    {
+      "identifier": "urn:air:ivmalinov.github.io:mcp:live-shopify-store-analyzer-enricher",
+      "type": "application/mcp-server-card+json",
+      "displayName": "ALFA Live Shopify Store Analyzer & Contact Enricher",
+      "description": "Zero-browser Shopify & Plus analyzer: 70+ apps & pixels, live catalog stats & verified emails.",
+      "url": "https://ivmalinov.github.io/mcp/live-shopify-store-analyzer-enricher.json"
+    },
+    {
+      "identifier": "urn:air:ivmalinov.github.io:mcp:website-contact-tech-enricher",
+      "type": "application/mcp-server-card+json",
+      "displayName": "ALFA Website Contact, Tech Stack & AI-Readiness Enricher",
+      "description": "4-in-1 B2B domain enricher: verified emails, DNS MX/SPF/DMARC, 125+ tech stack, llms.txt & RDAP.",
+      "url": "https://ivmalinov.github.io/mcp/website-contact-tech-enricher.json"
+    },
+    {
+      "identifier": "urn:air:ivmalinov.github.io:mcp:app-store-google-play-scraper",
+      "type": "application/mcp-server-card+json",
+      "displayName": "ALFA App Store & Google Play Intelligence Scraper",
+      "description": "Sub-second Apple App Store & Google Play MCP: app search, real installs, Top Charts & reviews.",
+      "url": "https://ivmalinov.github.io/mcp/app-store-google-play-scraper.json"
+    },
+    {
+      "identifier": "urn:air:ivmalinov.github.io:mcp:google-news-rss-article-scraper",
+      "type": "application/mcp-server-card+json",
+      "displayName": "ALFA Google News, RSS & Full-Text Markdown Scraper",
+      "description": "Zero-browser Google News & RSS MCP: decodes real URLs, bypasses 100-item cap & extracts Markdown.",
+      "url": "https://ivmalinov.github.io/mcp/google-news-rss-article-scraper.json"
+    }
+  ]
+}
