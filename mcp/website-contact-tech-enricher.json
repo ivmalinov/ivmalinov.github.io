@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.ivmalinov/website-contact-tech-enricher",
+  "title": "ALFA Website Contact, Tech Stack & AI-Readiness Enricher",
+  "description": "4-in-1 B2B domain enricher: verified emails, DNS MX/SPF/DMARC, 125+ tech stack, llms.txt & RDAP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/alfa_project/website-contact-tech-enricher",
+  "repository": {
+    "url": "https://github.com/ivmalinov/alfa-mcp-data-actors",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alfa-project--website-contact-tech-enricher.apify.actor/mcp",
+      "supportedProtocolVersions": ["2025-03-26", "2024-11-05"],
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token as a Bearer token (Apify Console > Settings > API & Integrations). Works on the free $5/mo tier.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}"
+        }
+      ]
+    }
+  ]
+}
